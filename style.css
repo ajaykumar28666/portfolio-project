@@ -1,0 +1,181 @@
+
+/* 1. Basic Styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f1f5f9;
+    color: #243047;
+    line-height: 1.7;
+}
+
+/* 2. Header */
+
+header {
+    background: linear-gradient(135deg, #172554, #2563eb);
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+header h1 {
+    font-size: 36px;
+    margin-bottom: 8px;
+}
+
+/* 3. Navigation */
+
+nav {
+    background-color: #1e40af;
+    padding: 15px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 8px 14px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: #60a5fa;
+    color: #172554;
+}
+
+/* 4. Sections */
+
+section {
+    padding: 30px;
+    margin: 25px auto;
+    width: 92%;
+    max-width: 1100px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.07);
+}
+
+h2 {
+    color: #1e40af;
+    margin-bottom: 18px;
+}
+
+ul li {
+    padding: 8px;
+}
+
+/* 5. Projects - Flexbox */
+
+.projects {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: #e0e7ff;
+    padding: 22px;
+    border-radius: 10px;
+    flex: 1 1 250px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(30,64,175,0.15);
+}
+
+/* 6. Contact Form */
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-family: inherit;
+}
+
+button {
+    background-color: #1e40af;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #172554;
+    transform: translateY(-2px);
+}
+
+/* 7. Footer */
+
+footer {
+    background-color: #172554;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* 8. Mobile Responsive Design */
+
+@media screen and (max-width: 600px) {
+
+    header {
+        padding: 30px 15px;
+    }
+
+    header h1 {
+        font-size: 27px;
+    }
+
+    nav {
+        gap: 5px;
+        padding: 10px 5px;
+    }
+
+    nav a {
+        padding: 7px 9px;
+        font-size: 14px;
+    }
+
+    section {
+        width: 94%;
+        padding: 20px 15px;
+        margin: 18px auto;
+    }
+
+    .projects {
+        flex-direction: column;
+    }
+
+    .card {
+        width: 100%;
+    }
+
+    input, textarea {
+        width: 100%;
+    }
+
+    button {
+        width: 100%;
+    }
+}
