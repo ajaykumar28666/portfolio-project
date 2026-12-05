@@ -1,67 +1,46 @@
-
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
     <meta charset="UTF-8">
-
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
-
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ajay Kumar | Portfolio</title>
 
     <!-- Google Font -->
-    <link rel="preconnect"
-          href="https://fonts.googleapis.com">
-
-    <link rel="preconnect"
-          href="https://fonts.gstatic.com" crossorigin>
-
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
-          rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
     <!-- External CSS File -->
     <link rel="stylesheet" href="style.css">
-
 </head>
 
 <body>
 
     <!-- Header -->
     <header>
-
         <h1>Ajay Kumar</h1>
-
         <p>B.Tech Computer Science Student</p>
-
         <p>Welcome to My Portfolio</p>
-
+        <button id="themeToggleBtn" type="button" aria-label="Toggle Dark or Light Mode">
+            Dark Mode
+        </button>
     </header>
-
 
     <!-- Navigation -->
     <nav>
-
         <a href="#about">About</a>
-
         <a href="#skills">Skills</a>
-
         <a href="#projects">Projects</a>
-
         <a href="#contact">Contact</a>
-
     </nav>
-
 
     <!-- About Section -->
     <section id="about">
-
         <h2>About Me</h2>
-
         <img src="https://via.placeholder.com/150"
              alt="Ajay Kumar portfolio profile placeholder"
              width="150">
-
         <p>
             Hello! My name is Ajay Kumar.
             I am a B.Tech Computer Science student.
@@ -71,124 +50,85 @@
             I enjoy learning new technologies
             and creating simple and useful websites.
         </p>
-
     </section>
-
 
     <!-- Skills Section -->
     <section id="skills">
-
         <h2>My Skills</h2>
-
         <ul>
-
             <li>C Programming</li>
-
             <li>Java</li>
-
             <li>Python</li>
-
             <li>Frontend Development</li>
-
         </ul>
-
     </section>
-
 
     <!-- Projects Section -->
     <section id="projects">
-
         <h2>My Projects</h2>
-
         <div class="projects">
 
             <!-- Project 1 -->
             <div class="card">
-
                 <h3>Portfolio Website</h3>
-
                 <p>
                     A personal website created using
                     HTML and CSS.
                 </p>
-
             </div>
-
 
             <!-- Project 2 -->
             <div class="card">
-
                 <h3>Student Management System</h3>
-
                 <p>
                     A basic project to manage
                     student information.
                 </p>
-
             </div>
-
 
             <!-- Project 3 -->
             <div class="card">
-
                 <h3>Blood Donor Finder</h3>
-
                 <p>
                     A frontend project to help
                     find blood donors.
                 </p>
-
             </div>
 
         </div>
-
     </section>
-
 
     <!-- Contact Section -->
     <section id="contact">
-
         <h2>Contact Me</h2>
-
-        <form>
-
+        <form id="contactForm" novalidate>
             <label for="name">Name:</label>
-
-            <input type="text"
-                   id="name"
-                   placeholder="Enter your name"
-                   required>
-
+            <input type="text" id="name" placeholder="Enter your name">
 
             <label for="email">Email:</label>
-
-            <input type="email"
-                   id="email"
-                   placeholder="Enter your email"
-                   required>
-
+            <input type="email" id="email" placeholder="Enter your email">
+            <p id="emailError" class="error-msg" role="alert"></p>
 
             <label for="message">Message:</label>
-
-            <textarea id="message"
-                      rows="5"
-                      placeholder="Write your message"></textarea>
-
+            <textarea id="message" rows="5" placeholder="Write your message"></textarea>
 
             <button type="submit">Submit</button>
-
+            <p id="formSuccess" class="success-msg"></p>
         </form>
-
     </section>
-
 
     <!-- Footer -->
     <footer>
-
         <p>© 2026 Ajay Kumar | All Rights Reserved</p>
-
     </footer>
 
+    <!-- Back to Top Button -->
+    <button id="backToTopBtn" type="button" class="back-to-top" aria-label="Back to top">
+        ↑ Top
+    </button>
+
+    <!-- External JavaScript File -->
+    <script src="script.js"></script>
 </body>
 
 </html>
